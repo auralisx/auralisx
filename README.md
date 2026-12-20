@@ -1,34 +1,22 @@
-```bash
+# Hi, I'm Sujan
 
-Profile
----------------------
-User        : Sujan
-origin      : Self-Taught
-Uptime      : Learning since 2024
-
+```yaml
+User        : Sujan Koju
+Origin      : Self-Taught
+Focus       : Web Development & Linux.
+Environment : Arch Linux · Neovim
 ```
 
-<br>
-    
+Self-taught developer focused on web development, automation, and refining keyboard-driven Linux workflows. Getting comfortable with Agentic Development.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/sujan-koju-6a7246193)
+
 ---
 
-## GitHub Analytics
+### Linux Workflow & Setup
+- **[dotfiles](https://github.com/auralisx/dotfiles)** — My current Linux setup and workflow configurations.
+- **[zed-vim-config](https://github.com/auralisx/zed-vim-config)** — Custom Vim mode settings and keymaps for the Zed editor.
 
-<div align="center" style="display: flex; flex-direction: column; gap: 16px; margin: 20px 0;">
-  <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 16px;">
-    <img src="https://github-readme-stats.vercel.app/api?username=auralisx&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" height="180" />
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=auralisx&layout=compact&theme=tokyonight" height="180" />
-  </div>
-
-  <!-- Contribution Snake -->
-  <picture style="margin-top: 20px;">
-    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/auralisx/auralisx/blob/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github.com/auralisx/auralisx/blob/output/github-contribution-grid-snake.svg" />
-    <img alt="GitHub Contribution Snake" src="https://github.com/auralisx/auralisx/blob/output/github-contribution-grid-snake-dark.svg" width="100%" style="border-radius: 10px;" />
-  </picture>
-</div>
-<br>
-
-[![LinkedIn](https://img.shields.io/badge/linkedin-%231E77B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/sujan-koju-6a7246193)
-[![Reddit](https://img.shields.io/badge/reddit-%23FF4500.svg?style=for-the-badge&logo=reddit&logoColor=white)](https://www.reddit.com/user/SujanKoju/)
-[![Gmail](https://img.shields.io/badge/gmail-%23EA4335.svg?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sujan.koju111@gmail.com)
+### Projects & Resources
+- **[lab-report](https://github.com/auralisx/lab-report)** — Automated lab report generation using Google Workspace (Forms, Sheets, Docs, Drive) and Google Apps Script.
+- **[wordpress-development-resources](https://github.com/auralisx/wordpress-development-resources)** — A curated reference of modern WordPress development resources *(archived)*.
